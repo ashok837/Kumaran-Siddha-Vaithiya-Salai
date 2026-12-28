@@ -1,6 +1,6 @@
 import {useState} from 'react'
 import {ui,treatments,extra} from './content'
-const WHATSAPP_NUMBER='917339499230'
+const WHATSAPP_NUMBER='916385123489'
 export default function Booking({lang}){
   const [d,setD]=useState({name:'',phone:'',email:'',treatment:'',preferred_date:'',message:''}),[st,setSt]=useState('')
   const f=ui.f,set=k=>e=>setD({...d,[k]:e.target.value})

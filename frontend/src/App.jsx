@@ -4,7 +4,7 @@ import Hero3D from './Hero3D'
 import Booking from './Booking'
 import Admin from './Admin'
 import {nav,ui,treatments,extra,videos} from './content'
-const PHONE='+917339499230',fade={initial:{opacity:0,y:28},whileInView:{opacity:1,y:0},viewport:{once:true,amount:.2},transition:{duration:.6}}
+const PHONE='+916385123489',fade={initial:{opacity:0,y:28},whileInView:{opacity:1,y:0},viewport:{once:true,amount:.2},transition:{duration:.6}}
 const Head=({tag,h,lang,c})=>(<motion.div {...fade} className={c?'text-center':''}><span className="rounded-full bg-leaf-500/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-leaf-500">{tag[lang]}</span>
   <h2 className="mt-3 font-serif text-3xl font-bold md:text-4xl">{h[lang]}</h2><div className={`mt-3 h-1 w-14 rounded bg-gold ${c?'mx-auto':''}`}/></motion.div>)
 function Card({x,lang,more}){const [o,setO]=useState(false)
@@ -63,7 +63,7 @@ function Site(){
             <p className="mt-4 text-sm leading-7 text-white/75">{lang==='en'?'Call us directly or find the clinic. For an appointment, share a few details and we’ll be in touch.':'நேரடியாக அழைக்கவும் அல்லது மருத்துவமனைக்கு வரவும். சந்திப்புக்கு சில விவரங்களை அனுப்புங்கள்; நாங்கள் தொடர்புகொள்கிறோம்.'}</p>
             <div className="mt-9 space-y-4">
               <a href={'tel:'+PHONE} className="group flex items-center gap-4 rounded-2xl border border-white/15 bg-white/[.08] p-4 transition hover:bg-white/[.14]">
-                <span className="grid h-12 w-12 flex-none place-items-center rounded-xl bg-gold text-leaf-900">☎</span><span><span className="block text-[11px] font-bold uppercase tracking-[.16em] text-white/60">{lang==='en'?'Call the clinic':'அழைக்கவும்'}</span><span className="mt-1 block font-semibold">+91 73394 99230</span></span><span className="ml-auto text-white/50 transition group-hover:translate-x-1">→</span>
+                <span className="grid h-12 w-12 flex-none place-items-center rounded-xl bg-gold text-leaf-900">☎</span><span><span className="block text-[11px] font-bold uppercase tracking-[.16em] text-white/60">{lang==='en'?'Call the clinic':'அழைக்கவும்'}</span><span className="mt-1 block font-semibold">+91 63851 23489</span></span><span className="ml-auto text-white/50 transition group-hover:translate-x-1">→</span>
               </a>
               <a href="https://www.google.com/maps/search/?api=1&amp;query=1V%2C%20151%2C%20Marudhamalai%20Rd%2C%20MG%20Colony%2C%20Vadavalli%2C%20Coimbatore%2C%20Tamil%20Nadu%20641041" target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 rounded-2xl border border-white/15 bg-white/[.08] p-4 transition hover:bg-white/[.14]">
                 <span className="grid h-12 w-12 flex-none place-items-center rounded-xl bg-gold text-leaf-900">⌖</span><span><span className="block text-[11px] font-bold uppercase tracking-[.16em] text-white/60">{lang==='en'?'Visit our clinic':'மருத்துவமனை முகவரி'}</span><span className="mt-1 block text-sm leading-6">1V, 151, Marudhamalai Rd, MG Colony, Vadavalli, Coimbatore, Tamil Nadu 641041</span></span><span className="ml-auto mt-1 text-white/50 transition group-hover:translate-x-1">↗</span>
