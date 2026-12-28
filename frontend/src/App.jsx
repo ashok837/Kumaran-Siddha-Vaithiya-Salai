@@ -49,18 +49,32 @@ function Site(){
           ▶ {lang==='en'?'See more on YouTube':'YouTube இல் மேலும் காண்க'}
         </a>
       </div></section>
-    <section id="book" className="bg-gradient-to-br from-leaf-900 via-leaf-700 to-[#4d8a3c] px-5 py-20 text-center text-white"><Head tag={ui.bkT} h={ui.bkH} lang={lang} c/>
-      <div className="mx-auto mt-8 grid max-w-4xl gap-4 text-left sm:grid-cols-2">
-        <a href={'tel:'+PHONE} className="flex items-center gap-4 rounded-3xl border border-white/20 bg-white/10 p-5 shadow-lg transition hover:-translate-y-1 hover:bg-white/15">
-          <span className="grid h-14 w-14 flex-none place-items-center rounded-2xl bg-gold text-2xl text-leaf-900">📞</span>
-          <span><span className="block text-xs font-semibold uppercase tracking-widest text-white/70">{lang==='en'?'Call the clinic':'கிளினிக்கை அழைக்க'}</span><span className="mt-1 block text-xl font-bold">+91 73394 99230</span></span>
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=1V%2C%20151%2C%20Marudhamalai%20Rd%2C%20MG%20Colony%2C%20Vadavalli%2C%20Coimbatore%2C%20Tamil%20Nadu%20641041" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 rounded-3xl border border-white/20 bg-white/10 p-5 shadow-lg transition hover:-translate-y-1 hover:bg-white/15">
-          <span className="grid h-14 w-14 flex-none place-items-center rounded-2xl bg-gold text-2xl text-leaf-900">📍</span>
-          <span><span className="block text-xs font-semibold uppercase tracking-widest text-white/70">{lang==='en'?'Visit our clinic':'எங்கள் கிளினிக்கிற்கு வருக'}</span><span className="mt-1 block text-sm font-medium leading-relaxed sm:text-base">1V, 151, Marudhamalai Rd, MG Colony, Vadavalli, Coimbatore, Tamil Nadu 641041</span></span>
-        </a>
+    <section id="book" className="relative overflow-hidden bg-[#f5f3e9] px-5 py-20 md:py-24">
+      <div className="pointer-events-none absolute -right-24 top-0 h-80 w-80 rounded-full bg-gold/10 blur-3xl"/>
+      <div className="relative mx-auto max-w-6xl">
+        <div className="mb-10 text-center"><span className="rounded-full bg-leaf-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[.18em] text-leaf-500">{ui.bkT[lang]}</span>
+          <h2 className="mt-4 font-serif text-4xl font-bold text-leaf-900 md:text-5xl">{ui.bkH[lang]}</h2>
+          <p className="mx-auto mt-3 max-w-xl text-leaf-900/65">{lang==='en'?'Tell us what you need. Our clinic team will get back to you to arrange a suitable visit.':'உங்கள் தேவையைப் பகிருங்கள். உங்களுக்கு ஏற்ற நேரத்தை ஏற்பாடு செய்ய எங்கள் மருத்துவமனை குழு தொடர்புகொள்ளும்.'}</p>
+          <div className="mx-auto mt-5 h-1 w-14 rounded bg-gold"/></div>
+        <div className="grid overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_80px_-36px_rgba(20,60,39,.35)] lg:grid-cols-[.78fr_1.22fr]">
+          <aside className="relative overflow-hidden bg-gradient-to-br from-leaf-900 via-leaf-700 to-[#397344] p-7 text-white sm:p-10 lg:p-12">
+            <span className="text-xs font-bold uppercase tracking-[.2em] text-yellow-200">{lang==='en'?'We are here for you':'உங்களுக்காக இங்கே இருக்கிறோம்'}</span>
+            <h3 className="mt-4 max-w-sm font-serif text-3xl font-bold leading-tight">{lang==='en'?'A thoughtful first step towards feeling better.':'நலம்பெறுவதற்கான அக்கறையான முதல் படி.'}</h3>
+            <p className="mt-4 text-sm leading-7 text-white/75">{lang==='en'?'Call us directly or find the clinic. For an appointment, share a few details and we’ll be in touch.':'நேரடியாக அழைக்கவும் அல்லது மருத்துவமனைக்கு வரவும். சந்திப்புக்கு சில விவரங்களை அனுப்புங்கள்; நாங்கள் தொடர்புகொள்கிறோம்.'}</p>
+            <div className="mt-9 space-y-4">
+              <a href={'tel:'+PHONE} className="group flex items-center gap-4 rounded-2xl border border-white/15 bg-white/[.08] p-4 transition hover:bg-white/[.14]">
+                <span className="grid h-12 w-12 flex-none place-items-center rounded-xl bg-gold text-leaf-900">☎</span><span><span className="block text-[11px] font-bold uppercase tracking-[.16em] text-white/60">{lang==='en'?'Call the clinic':'அழைக்கவும்'}</span><span className="mt-1 block font-semibold">+91 73394 99230</span></span><span className="ml-auto text-white/50 transition group-hover:translate-x-1">→</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=1V%2C%20151%2C%20Marudhamalai%20Rd%2C%20MG%20Colony%2C%20Vadavalli%2C%20Coimbatore%2C%20Tamil%20Nadu%20641041" target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 rounded-2xl border border-white/15 bg-white/[.08] p-4 transition hover:bg-white/[.14]">
+                <span className="grid h-12 w-12 flex-none place-items-center rounded-xl bg-gold text-leaf-900">⌖</span><span><span className="block text-[11px] font-bold uppercase tracking-[.16em] text-white/60">{lang==='en'?'Visit our clinic':'மருத்துவமனை முகவரி'}</span><span className="mt-1 block text-sm leading-6">1V, 151, Marudhamalai Rd, MG Colony, Vadavalli, Coimbatore, Tamil Nadu 641041</span></span><span className="ml-auto mt-1 text-white/50 transition group-hover:translate-x-1">↗</span>
+              </a>
+            </div>
+            <div className="mt-8 flex items-center gap-3 border-t border-white/15 pt-6 text-xs text-white/65"><span className="grid h-8 w-8 place-items-center rounded-full bg-white/10">✓</span>{lang==='en'?'Your details are handled with care':'உங்கள் விவரங்கள் கவனத்துடன் கையாளப்படும்'}</div>
+          </aside>
+          <div className="p-6 sm:p-9 lg:p-12"><div className="mb-6"><h3 className="font-serif text-2xl font-bold text-leaf-900">{lang==='en'?'Request an appointment':'சந்திப்பைக் கோருங்கள்'}</h3><p className="mt-1 text-sm text-leaf-900/55">{lang==='en'?'Fields marked as optional can be left blank.':'விருப்பம் எனக் குறிப்பிடப்பட்ட புலங்களை காலியாக விடலாம்.'}</p></div><Booking lang={lang}/></div>
+        </div>
       </div>
-      <Booking lang={lang}/></section>
+    </section>
     <footer className="p-6 text-center text-sm text-leaf-900/60">© 2026 {ui.clinic.en} · {ui.clinic.ta} · <a href="#/admin" className="underline">Admin</a></footer>
   </>)}
 export default function App(){
