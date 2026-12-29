@@ -1,4 +1,4 @@
-const L=(en,ta)=>({en,ta})
+﻿const L=(en,ta)=>({en,ta})
 export const nav=[['about',L('About','அறிமுகம்')],['doctor',L('Doctor','மருத்துவர்')],['treatments',L('Treatments','சிகிச்சைகள்')],['extra',L('More','மேலும்')],['videos',L('Videos','காணொளி')],['book',L('Book','முன்பதிவு')]]
 export const ui={
  clinic:L('Kumaran Siddha Vaithiya Salai','குமரன் சித்த வைத்திய சாலை'),
@@ -19,17 +19,22 @@ export const ui={
 export const treatments=[
  {i:'🦶',img:'/images/diabetic-foot-care.jpeg',t:L('Diabetic Foot','நீரிழிவு பாதப் புண்'),d:L('In diabetes, the nerves of the legs can be affected, causing poor circulation and sores. Our Siddha sages prescribed effective herbal remedies, which we prepare and provide. They improve blood circulation, help new cells grow and let the sores heal completely.','நீரிழிவால் கால்களின் நரம்பு மண்டலம் பாதிக்கப்பட்டு, இரத்த ஓட்டம் குறைந்து புண்கள் உருவாகின்றன. சித்தர்கள் வகுத்த மூலிகை மருந்துகளை நாங்களே தயாரித்து வழங்குகிறோம். இவை இரத்த ஓட்டத்தை மேம்படுத்தி, புதிய செல்கள் வளர்ந்து புண்கள் முழுமையாக ஆற உதவுகின்றன.')},
  {i:'🔥',img:'/images/ulcer-care.png',t:L('Ulcer','அல்சர் (வயிற்றுப்புண்)'),d:L('For ulcers, stomach pain, burning in the stomach or chest, belching, frequent bowel movements, constipation and dizziness, we offer remedies made from excellent herbs as prescribed by our Siddhars, for lasting relief.','அல்சர், வயிற்று வலி, வயிறு/நெஞ்செரிச்சல், ஏப்பம், அடிக்கடி மலம் கழித்தல், மலச்சிக்கல், தலைச்சுற்றல் ஆகியவற்றுக்கு சித்தர்கள் கூறியபடி சிறந்த மூலிகைகளால் தயாரித்த மருந்துகள் — நீடித்த தீர்வு.')},
- {i:'👂',img:'/images/ear-problems-care.png',t:L('Ear Problems','காது பிரச்சனைகள்'),d:L('Ear problems mainly arise from nervous system impairment: reduced hearing, tinnitus, ear discharge (pus), dizziness, vertigo and unsteadiness while walking.','காது பிரச்சனைகள் பெரும்பாலும் நரம்பு மண்டலக் கோளாறால் ஏற்படுகின்றன: கேட்கும் திறன் குறைதல், காதில் இரைச்சல், காதில் சீழ் வடிதல், தலைச்சுற்றல், நடக்கும்போது தள்ளாட்டம்.')},
- {i:'🌱',img:'/images/hemorrhoids.svg',t:L('Hemorrhoids (Piles)','மூல நோய்'),d:L('Herbal medicine for piles, including bleeding and protruding tissue. Made from potent herbs as prescribed by our Siddha sages, these remedies are safe with no side effects.','இரத்தம் வருதல், சதை வெளியே வருதல் உள்ளிட்ட மூல நோய்க்கு மூலிகை மருந்துகள். சித்தர்கள் கூறிய வீரியமிக்க மூலிகைகளால் தயாரிக்கப்படும் இவை பாதுகாப்பானவை, பக்க விளைவுகள் இல்லாதவை.')}]
+ {i:'👂',img:'/images/ear-problems-care.jpeg',t:L('Ear Problems','காது பிரச்சனைகள்'),d:L('Ear problems mainly arise from nervous system impairment: reduced hearing, tinnitus, ear discharge (pus), dizziness, vertigo and unsteadiness while walking.','காது பிரச்சனைகள் பெரும்பாலும் நரம்பு மண்டலக் கோளாறால் ஏற்படுகின்றன: கேட்கும் திறன் குறைதல், காதில் இரைச்சல், காதில் சீழ் வடிதல், தலைச்சுற்றல், நடக்கும்போது தள்ளாட்டம்.')},
+ {i:'🌱',img:'/images/hemorrhoids-care.jpeg',t:L('Hemorrhoids (Piles)','மூல நோய்'),d:L('Herbal medicine for piles, including bleeding and protruding tissue. Made from potent herbs as prescribed by our Siddha sages, these remedies are safe with no side effects.','இரத்தம் வருதல், சதை வெளியே வருதல் உள்ளிட்ட மூல நோய்க்கு மூலிகை மருந்துகள். சித்தர்கள் கூறிய வீரியமிக்க மூலிகைகளால் தயாரிக்கப்படும் இவை பாதுகாப்பானவை, பக்க விளைவுகள் இல்லாதவை.')}]
 export const extra=[
  {i:'😴',img:'/images/insomnia-palpitations.svg',t:L('Insomnia & Palpitations','தூக்கமின்மை, படபடப்பு')},
  {i:'💓',img:'/images/high-bp.svg',t:L('High BP, Dizziness & Fainting','அதிக இரத்த அழுத்தம், தலைச்சுற்றல், மயக்கம்')},
- {i:'💎',img:'/images/kidney-gallstones.svg',t:L('Kidney & Gallstones','கிட்னி கல், பித்தப்பை கல்')},
- {i:'🫀',img:'/images/fatty-liver-pancreas.svg',t:L('Fatty Liver & Pancreas Swelling','பேட்டி லிவர், கணைய வீக்கம்')},
- {i:'🦴',img:'/images/joint-back-pain.svg',t:L('Joint & Back Pain','மூட்டு வலி, முதுகு வலி')}]
+ {i:'💎',img:'/images/kidney-gallstones-care.jpeg',t:L('Kidney & Gallstones','கிட்னி கல், பித்தப்பை கல்')},
+ {i:'🫀',img:'/images/fatty-liver-pancreas-care.jpeg',t:L('Fatty Liver & Pancreas Swelling','பேட்டி லிவர், கணைய வீக்கம்')},
+ {i:'🦴',img:'/images/joint-back-pain-care.jpeg',t:L('Joint & Back Pain','மூட்டு வலி, முதுகு வலி')}]
 
 export const videos=[
  'PkMwjTGGS8w',
  'UosJq83d1uI',
  'pi4g9rAnrmM'
 ]
+
+
+
+
+
