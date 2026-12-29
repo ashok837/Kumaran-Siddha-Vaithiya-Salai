@@ -22,8 +22,8 @@ export const treatments=[
  {i:'👂',img:'/images/ear-problems-care.jpeg',t:L('Ear Problems','காது பிரச்சனைகள்'),d:L('Ear problems mainly arise from nervous system impairment: reduced hearing, tinnitus, ear discharge (pus), dizziness, vertigo and unsteadiness while walking.','காது பிரச்சனைகள் பெரும்பாலும் நரம்பு மண்டலக் கோளாறால் ஏற்படுகின்றன: கேட்கும் திறன் குறைதல், காதில் இரைச்சல், காதில் சீழ் வடிதல், தலைச்சுற்றல், நடக்கும்போது தள்ளாட்டம்.')},
  {i:'🌱',img:'/images/hemorrhoids-care.jpeg',t:L('Hemorrhoids (Piles)','மூல நோய்'),d:L('Herbal medicine for piles, including bleeding and protruding tissue. Made from potent herbs as prescribed by our Siddha sages, these remedies are safe with no side effects.','இரத்தம் வருதல், சதை வெளியே வருதல் உள்ளிட்ட மூல நோய்க்கு மூலிகை மருந்துகள். சித்தர்கள் கூறிய வீரியமிக்க மூலிகைகளால் தயாரிக்கப்படும் இவை பாதுகாப்பானவை, பக்க விளைவுகள் இல்லாதவை.')}]
 export const extra=[
- {i:'😴',img:'/images/insomnia-palpitations.svg',t:L('Insomnia & Palpitations','தூக்கமின்மை, படபடப்பு')},
- {i:'💓',img:'/images/high-bp.svg',t:L('High BP, Dizziness & Fainting','அதிக இரத்த அழுத்தம், தலைச்சுற்றல், மயக்கம்')},
+ {i:'😴',img:'/images/insomnia-palpitations-care.jpeg',t:L('Insomnia & Palpitations','தூக்கமின்மை, படபடப்பு')},
+ {i:'💓',img:'/images/high-bp-care.png',t:L('High BP, Dizziness & Fainting','அதிக இரத்த அழுத்தம், தலைச்சுற்றல், மயக்கம்')},
  {i:'💎',img:'/images/kidney-gallstones-care.jpeg',t:L('Kidney & Gallstones','கிட்னி கல், பித்தப்பை கல்')},
  {i:'🫀',img:'/images/fatty-liver-pancreas-care.jpeg',t:L('Fatty Liver & Pancreas Swelling','பேட்டி லிவர், கணைய வீக்கம்')},
  {i:'🦴',img:'/images/joint-back-pain-care.jpeg',t:L('Joint & Back Pain','மூட்டு வலி, முதுகு வலி')}]
@@ -33,6 +33,8 @@ export const videos=[
  'UosJq83d1uI',
  'pi4g9rAnrmM'
 ]
+
+
 
 
 
