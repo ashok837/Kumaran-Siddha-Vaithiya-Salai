@@ -33,8 +33,18 @@ function Site(){
         <motion.img src="/logo.png" alt="Kumaran Siddha Clinic" initial={{opacity:0,scale:.85}} animate={{opacity:1,scale:1}} transition={{duration:.8,delay:.2}} className="mx-auto w-72 rounded-3xl shadow-2xl md:w-full md:max-w-sm"/></div></section>
     <section id="about" className="mx-auto max-w-6xl px-5 py-20"><Head tag={ui.aboutT} h={ui.aboutH} lang={lang}/><motion.p {...fade} className="mt-6 max-w-3xl text-lg text-leaf-900/75">{ui.about[lang]}</motion.p></section>
     <section id="doctor" className="bg-white py-20"><div className="mx-auto max-w-6xl px-5"><Head tag={ui.docT} h={ui.docH} lang={lang}/>
-      <motion.div {...fade} className="mt-8 flex flex-wrap items-center gap-8 rounded-3xl border border-[#e7dfc7] bg-cream p-8 shadow-lg"><div className="h-36 w-36 flex-none overflow-hidden rounded-full border-4 border-gold bg-white"><img src="/images/siddha-physician.png" alt="Siddha physician" className="h-full w-full object-cover"/></div>
-        <div><h3 className="font-serif text-2xl font-bold">Dr. [Doctor Name] <span className="text-base opacity-60">/ டாக்டர் [பெயர்]</span></h3><p className="mt-2 text-leaf-900/70">{ui.doc[lang]}</p></div></motion.div></div></section>
+      <motion.div {...fade} className="mt-8 overflow-hidden rounded-[2rem] border border-[#e7dfc7] bg-cream shadow-lg md:grid md:grid-cols-[minmax(320px,.95fr)_minmax(360px,1.05fr)]">
+        <div className="relative min-h-[440px] overflow-hidden bg-[#dfe8d8] sm:min-h-[520px] md:min-h-[620px]">
+          <img src="/images/siddha-physician.png" alt="Siddha physician" className="absolute inset-0 h-full w-full object-cover object-center"/>
+        </div>
+        <div className="flex flex-col justify-center p-8 sm:p-12 lg:p-16">
+          <span className="mb-4 text-xs font-bold uppercase tracking-[.18em] text-gold">{lang==='en'?'Lead Siddha Physician':'முதன்மை சித்த மருத்துவர்'}</span>
+          <h3 className="font-serif text-3xl font-bold text-leaf-900 md:text-4xl">Dr. [Doctor Name]</h3>
+          <p className="mt-2 font-serif text-xl text-leaf-500">டாக்டர் [பெயர்]</p>
+          <div className="mt-5 h-1 w-14 rounded bg-gold"/>
+          <p className="mt-6 max-w-xl text-base leading-8 text-leaf-900/70 md:text-lg">{ui.doc[lang]}</p>
+        </div>
+      </motion.div></div></section>
     <section id="treatments" className="mx-auto max-w-6xl px-5 py-20"><Head tag={ui.trT} h={ui.trH} lang={lang}/>
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{treatments.map(x=><Card key={x.t.en} x={x} lang={lang}/>)}</div></section>
     <section id="extra" className="bg-white py-20"><div className="mx-auto max-w-6xl px-5"><Head tag={ui.exT} h={ui.exH} lang={lang}/>
